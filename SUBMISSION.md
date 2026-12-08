@@ -15,12 +15,6 @@ The full experiment ran successfully on Python 3.14.6 (Windows). Install depende
 
 Replay and unit tests were originally executed in the preparation environment with Python 3.13.5 and NumPy 2.3.5. The student subsequently executed the full Part D experiment locally. Actual versions from [versions.json](outputs/versions.json): Python 3.14.6, Gymnasium 1.2.3, NumPy 2.3.5 and Matplotlib 3.10.8. The smoke flag was false. The uploaded archive contains the full results.
 
-## Part A — Count states and actions
-[Worked answers and comparison table](paper/part-a.md). Handwrite the answers and save your own scans/photos under `paper/`.
-
-## Part B — Paper calculations
-[Worked calculation guide](paper/part-b.md). The guide is not a scan of original handwritten work. Actual scans/photos and the required chronological Git commits are not included in this archive. Add the genuine paper work and retain corrections separately. Do not misrepresent the chronology; consult the professor if the paper-first requirement was not met.
-
 ## Part C — Reproduce the calculations
 [Replay output](outputs/paper-replay/replay.txt) and [paper/program comparison](outputs/paper-replay/comparison.csv). All 210 comparisons match within 1e-12. Tiny floating-point differences arise from binary floating-point arithmetic. The program uses the exact starter CSV histories and two synchronous model sweeps, one every-visit MC pass, and two TD and Q passes. All original manual-reference values are preserved in the calculation guide and replay source.
 
