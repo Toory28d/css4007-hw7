@@ -1,0 +1,211 @@
+method,state/action,stage,paper,program,difference,explanation
+MC,A,game 1 step 1 return,1,1.0,0.0,match
+MC,B,game 1 step 2 return,1,1.0,0.0,match
+MC,A,game 2 step 1 return,-1,-1.0,0.0,match
+MC,C,game 3 step 1 return,0,0.0,0.0,match
+MC,D,game 3 step 2 return,0,0.0,0.0,match
+MC,E,game 3 step 3 return,0,0.0,0.0,match
+MC,A,game 4 step 1 return,-1,-1.0,0.0,match
+MC,B,game 4 step 2 return,-1,-1.0,0.0,match
+Model,"A,1,B",count,2,2,0,match
+Model,"A,1,B",pair count,3,3,0,match
+Model,"A,1,B",P,0.6666666666666666,0.6666666666666666,0.0,match
+Model,"A,1,B",R,0,0.0,0.0,match
+Model,"B,0,END",count,2,2,0,match
+Model,"B,0,END",pair count,2,2,0,match
+Model,"B,0,END",P,1,1.0,0.0,match
+Model,"B,0,END",R,0,0.0,0.0,match
+Model,"A,1,END",count,1,1,0,match
+Model,"A,1,END",pair count,3,3,0,match
+Model,"A,1,END",P,0.3333333333333333,0.3333333333333333,0.0,match
+Model,"A,1,END",R,-1,-1.0,0.0,match
+Model,"C,1,D",count,1,1,0,match
+Model,"C,1,D",pair count,1,1,0,match
+Model,"C,1,D",P,1,1.0,0.0,match
+Model,"C,1,D",R,0,0.0,0.0,match
+Model,"D,1,E",count,1,1,0,match
+Model,"D,1,E",pair count,1,1,0,match
+Model,"D,1,E",P,1,1.0,0.0,match
+Model,"D,1,E",R,0,0.0,0.0,match
+Model,"E,0,END",count,1,1,0,match
+Model,"E,0,END",pair count,1,1,0,match
+Model,"E,0,END",P,1,1.0,0.0,match
+Model,"E,0,END",R,0,0.0,0.0,match
+Model,A,sweep 1,-0.3333333333333333,-0.3333333333333333,0.0,match
+Model,B,sweep 1,0,0.0,0.0,match
+Model,C,sweep 1,0,0.0,0.0,match
+Model,D,sweep 1,0,0.0,0.0,match
+Model,E,sweep 1,0,0.0,0.0,match
+Model,A,sweep 2,-0.3333333333333333,-0.3333333333333333,0.0,match
+Model,B,sweep 2,0,0.0,0.0,match
+Model,C,sweep 2,0,0.0,0.0,match
+Model,D,sweep 2,0,0.0,0.0,match
+Model,E,sweep 2,0,0.0,0.0,match
+MC,A,count,3,3,0,match
+MC,A,mean,-0.3333333333333333,-0.3333333333333333,0.0,match
+MC,B,count,2,2,0,match
+MC,B,mean,0,0.0,0.0,match
+MC,C,count,1,1,0,match
+MC,C,mean,0,0.0,0.0,match
+MC,D,count,1,1,0,match
+MC,D,mean,0,0.0,0.0,match
+MC,E,count,1,1,0,match
+MC,E,mean,0,0.0,0.0,match
+TD,A,pass 1 game 1 step 1 old,0,0.0,0.0,match
+TD,A,pass 1 game 1 step 1 successor,0,0.0,0.0,match
+TD,A,pass 1 game 1 step 1 target,0,0.0,0.0,match
+TD,A,pass 1 game 1 step 1 new,0,0.0,0.0,match
+TD,B,pass 1 game 1 step 2 old,0,0.0,0.0,match
+TD,B,pass 1 game 1 step 2 successor,0,0.0,0.0,match
+TD,B,pass 1 game 1 step 2 target,1,1.0,0.0,match
+TD,B,pass 1 game 1 step 2 new,0.1,0.1,0.0,match
+TD,A,pass 1 game 2 step 1 old,0,0.0,0.0,match
+TD,A,pass 1 game 2 step 1 successor,0,0.0,0.0,match
+TD,A,pass 1 game 2 step 1 target,-1,-1.0,0.0,match
+TD,A,pass 1 game 2 step 1 new,-0.1,-0.1,0.0,match
+TD,C,pass 1 game 3 step 1 old,0,0.0,0.0,match
+TD,C,pass 1 game 3 step 1 successor,0,0.0,0.0,match
+TD,C,pass 1 game 3 step 1 target,0,0.0,0.0,match
+TD,C,pass 1 game 3 step 1 new,0,0.0,0.0,match
+TD,D,pass 1 game 3 step 2 old,0,0.0,0.0,match
+TD,D,pass 1 game 3 step 2 successor,0,0.0,0.0,match
+TD,D,pass 1 game 3 step 2 target,0,0.0,0.0,match
+TD,D,pass 1 game 3 step 2 new,0,0.0,0.0,match
+TD,E,pass 1 game 3 step 3 old,0,0.0,0.0,match
+TD,E,pass 1 game 3 step 3 successor,0,0.0,0.0,match
+TD,E,pass 1 game 3 step 3 target,0,0.0,0.0,match
+TD,E,pass 1 game 3 step 3 new,0,0.0,0.0,match
+TD,A,pass 1 game 4 step 1 old,-0.1,-0.1,0.0,match
+TD,A,pass 1 game 4 step 1 successor,0.1,0.1,0.0,match
+TD,A,pass 1 game 4 step 1 target,0.1,0.1,0.0,match
+TD,A,pass 1 game 4 step 1 new,-0.08,-0.08,0.0,match
+TD,B,pass 1 game 4 step 2 old,0.1,0.1,0.0,match
+TD,B,pass 1 game 4 step 2 successor,0,0.0,0.0,match
+TD,B,pass 1 game 4 step 2 target,-1,-1.0,0.0,match
+TD,B,pass 1 game 4 step 2 new,-0.01,-0.010000000000000009,-8.673617379884035e-18,match
+TD,A,pass 1 final,-0.08,-0.08,0.0,match
+TD,B,pass 1 final,-0.01,-0.010000000000000009,-8.673617379884035e-18,match
+TD,C,pass 1 final,0,0.0,0.0,match
+TD,D,pass 1 final,0,0.0,0.0,match
+TD,E,pass 1 final,0,0.0,0.0,match
+TD,A,pass 2 game 1 step 1 old,-0.08,-0.08,0.0,match
+TD,A,pass 2 game 1 step 1 successor,-0.01,-0.010000000000000009,-8.673617379884035e-18,match
+TD,A,pass 2 game 1 step 1 target,-0.01,-0.010000000000000009,-8.673617379884035e-18,match
+TD,A,pass 2 game 1 step 1 new,-0.073,-0.07300000000000001,-1.3877787807814457e-17,match
+TD,B,pass 2 game 1 step 2 old,-0.01,-0.010000000000000009,-8.673617379884035e-18,match
+TD,B,pass 2 game 1 step 2 successor,0,0.0,0.0,match
+TD,B,pass 2 game 1 step 2 target,1,1.0,0.0,match
+TD,B,pass 2 game 1 step 2 new,0.091,0.091,0.0,match
+TD,A,pass 2 game 2 step 1 old,-0.073,-0.07300000000000001,-1.3877787807814457e-17,match
+TD,A,pass 2 game 2 step 1 successor,0,0.0,0.0,match
+TD,A,pass 2 game 2 step 1 target,-1,-1.0,0.0,match
+TD,A,pass 2 game 2 step 1 new,-0.1657,-0.16570000000000001,-2.7755575615628914e-17,match
+TD,C,pass 2 game 3 step 1 old,0,0.0,0.0,match
+TD,C,pass 2 game 3 step 1 successor,0,0.0,0.0,match
+TD,C,pass 2 game 3 step 1 target,0,0.0,0.0,match
+TD,C,pass 2 game 3 step 1 new,0,0.0,0.0,match
+TD,D,pass 2 game 3 step 2 old,0,0.0,0.0,match
+TD,D,pass 2 game 3 step 2 successor,0,0.0,0.0,match
+TD,D,pass 2 game 3 step 2 target,0,0.0,0.0,match
+TD,D,pass 2 game 3 step 2 new,0,0.0,0.0,match
+TD,E,pass 2 game 3 step 3 old,0,0.0,0.0,match
+TD,E,pass 2 game 3 step 3 successor,0,0.0,0.0,match
+TD,E,pass 2 game 3 step 3 target,0,0.0,0.0,match
+TD,E,pass 2 game 3 step 3 new,0,0.0,0.0,match
+TD,A,pass 2 game 4 step 1 old,-0.1657,-0.16570000000000001,-2.7755575615628914e-17,match
+TD,A,pass 2 game 4 step 1 successor,0.091,0.091,0.0,match
+TD,A,pass 2 game 4 step 1 target,0.091,0.091,0.0,match
+TD,A,pass 2 game 4 step 1 new,-0.14003,-0.14003000000000002,-2.7755575615628914e-17,match
+TD,B,pass 2 game 4 step 2 old,0.091,0.091,0.0,match
+TD,B,pass 2 game 4 step 2 successor,0,0.0,0.0,match
+TD,B,pass 2 game 4 step 2 target,-1,-1.0,0.0,match
+TD,B,pass 2 game 4 step 2 new,-0.0181,-0.018100000000000005,-3.469446951953614e-18,match
+TD,A,pass 2 final,-0.14003,-0.14003000000000002,-2.7755575615628914e-17,match
+TD,B,pass 2 final,-0.0181,-0.018100000000000005,-3.469446951953614e-18,match
+TD,C,pass 2 final,0,0.0,0.0,match
+TD,D,pass 2 final,0,0.0,0.0,match
+TD,E,pass 2 final,0,0.0,0.0,match
+Q,"A,1",pass 1 game 1 step 1 old,0,0.0,0.0,match
+Q,"A,1",pass 1 game 1 step 1 successor,0,0.0,0.0,match
+Q,"A,1",pass 1 game 1 step 1 target,0,0.0,0.0,match
+Q,"A,1",pass 1 game 1 step 1 new,0,0.0,0.0,match
+Q,"B,0",pass 1 game 1 step 2 old,0,0.0,0.0,match
+Q,"B,0",pass 1 game 1 step 2 successor,0,0.0,0.0,match
+Q,"B,0",pass 1 game 1 step 2 target,1,1.0,0.0,match
+Q,"B,0",pass 1 game 1 step 2 new,0.1,0.1,0.0,match
+Q,"A,1",pass 1 game 2 step 1 old,0,0.0,0.0,match
+Q,"A,1",pass 1 game 2 step 1 successor,0,0.0,0.0,match
+Q,"A,1",pass 1 game 2 step 1 target,-1,-1.0,0.0,match
+Q,"A,1",pass 1 game 2 step 1 new,-0.1,-0.1,0.0,match
+Q,"C,1",pass 1 game 3 step 1 old,0,0.0,0.0,match
+Q,"C,1",pass 1 game 3 step 1 successor,0,0.0,0.0,match
+Q,"C,1",pass 1 game 3 step 1 target,0,0.0,0.0,match
+Q,"C,1",pass 1 game 3 step 1 new,0,0.0,0.0,match
+Q,"D,1",pass 1 game 3 step 2 old,0,0.0,0.0,match
+Q,"D,1",pass 1 game 3 step 2 successor,0,0.0,0.0,match
+Q,"D,1",pass 1 game 3 step 2 target,0,0.0,0.0,match
+Q,"D,1",pass 1 game 3 step 2 new,0,0.0,0.0,match
+Q,"E,0",pass 1 game 3 step 3 old,0,0.0,0.0,match
+Q,"E,0",pass 1 game 3 step 3 successor,0,0.0,0.0,match
+Q,"E,0",pass 1 game 3 step 3 target,0,0.0,0.0,match
+Q,"E,0",pass 1 game 3 step 3 new,0,0.0,0.0,match
+Q,"A,1",pass 1 game 4 step 1 old,-0.1,-0.1,0.0,match
+Q,"A,1",pass 1 game 4 step 1 successor,0.1,0.1,0.0,match
+Q,"A,1",pass 1 game 4 step 1 target,0.1,0.1,0.0,match
+Q,"A,1",pass 1 game 4 step 1 new,-0.08,-0.08,0.0,match
+Q,"B,0",pass 1 game 4 step 2 old,0.1,0.1,0.0,match
+Q,"B,0",pass 1 game 4 step 2 successor,0,0.0,0.0,match
+Q,"B,0",pass 1 game 4 step 2 target,-1,-1.0,0.0,match
+Q,"B,0",pass 1 game 4 step 2 new,-0.01,-0.010000000000000009,-8.673617379884035e-18,match
+Q,"A,0",pass 1 final,0,0.0,0.0,match
+Q,"A,1",pass 1 final,-0.08,-0.08,0.0,match
+Q,"B,0",pass 1 final,-0.01,-0.010000000000000009,-8.673617379884035e-18,match
+Q,"B,1",pass 1 final,0,0.0,0.0,match
+Q,"C,0",pass 1 final,0,0.0,0.0,match
+Q,"C,1",pass 1 final,0,0.0,0.0,match
+Q,"D,0",pass 1 final,0,0.0,0.0,match
+Q,"D,1",pass 1 final,0,0.0,0.0,match
+Q,"E,0",pass 1 final,0,0.0,0.0,match
+Q,"E,1",pass 1 final,0,0.0,0.0,match
+Q,"A,1",pass 2 game 1 step 1 old,-0.08,-0.08,0.0,match
+Q,"A,1",pass 2 game 1 step 1 successor,0,0.0,0.0,match
+Q,"A,1",pass 2 game 1 step 1 target,0,0.0,0.0,match
+Q,"A,1",pass 2 game 1 step 1 new,-0.072,-0.07200000000000001,-1.3877787807814457e-17,match
+Q,"B,0",pass 2 game 1 step 2 old,-0.01,-0.010000000000000009,-8.673617379884035e-18,match
+Q,"B,0",pass 2 game 1 step 2 successor,0,0.0,0.0,match
+Q,"B,0",pass 2 game 1 step 2 target,1,1.0,0.0,match
+Q,"B,0",pass 2 game 1 step 2 new,0.091,0.091,0.0,match
+Q,"A,1",pass 2 game 2 step 1 old,-0.072,-0.07200000000000001,-1.3877787807814457e-17,match
+Q,"A,1",pass 2 game 2 step 1 successor,0,0.0,0.0,match
+Q,"A,1",pass 2 game 2 step 1 target,-1,-1.0,0.0,match
+Q,"A,1",pass 2 game 2 step 1 new,-0.1648,-0.1648,0.0,match
+Q,"C,1",pass 2 game 3 step 1 old,0,0.0,0.0,match
+Q,"C,1",pass 2 game 3 step 1 successor,0,0.0,0.0,match
+Q,"C,1",pass 2 game 3 step 1 target,0,0.0,0.0,match
+Q,"C,1",pass 2 game 3 step 1 new,0,0.0,0.0,match
+Q,"D,1",pass 2 game 3 step 2 old,0,0.0,0.0,match
+Q,"D,1",pass 2 game 3 step 2 successor,0,0.0,0.0,match
+Q,"D,1",pass 2 game 3 step 2 target,0,0.0,0.0,match
+Q,"D,1",pass 2 game 3 step 2 new,0,0.0,0.0,match
+Q,"E,0",pass 2 game 3 step 3 old,0,0.0,0.0,match
+Q,"E,0",pass 2 game 3 step 3 successor,0,0.0,0.0,match
+Q,"E,0",pass 2 game 3 step 3 target,0,0.0,0.0,match
+Q,"E,0",pass 2 game 3 step 3 new,0,0.0,0.0,match
+Q,"A,1",pass 2 game 4 step 1 old,-0.1648,-0.1648,0.0,match
+Q,"A,1",pass 2 game 4 step 1 successor,0.091,0.091,0.0,match
+Q,"A,1",pass 2 game 4 step 1 target,0.091,0.091,0.0,match
+Q,"A,1",pass 2 game 4 step 1 new,-0.13922,-0.13922,0.0,match
+Q,"B,0",pass 2 game 4 step 2 old,0.091,0.091,0.0,match
+Q,"B,0",pass 2 game 4 step 2 successor,0,0.0,0.0,match
+Q,"B,0",pass 2 game 4 step 2 target,-1,-1.0,0.0,match
+Q,"B,0",pass 2 game 4 step 2 new,-0.0181,-0.018100000000000005,-3.469446951953614e-18,match
+Q,"A,0",pass 2 final,0,0.0,0.0,match
+Q,"A,1",pass 2 final,-0.13922,-0.13922,0.0,match
+Q,"B,0",pass 2 final,-0.0181,-0.018100000000000005,-3.469446951953614e-18,match
+Q,"B,1",pass 2 final,0,0.0,0.0,match
+Q,"C,0",pass 2 final,0,0.0,0.0,match
+Q,"C,1",pass 2 final,0,0.0,0.0,match
+Q,"D,0",pass 2 final,0,0.0,0.0,match
+Q,"D,1",pass 2 final,0,0.0,0.0,match
+Q,"E,0",pass 2 final,0,0.0,0.0,match
+Q,"E,1",pass 2 final,0,0.0,0.0,match

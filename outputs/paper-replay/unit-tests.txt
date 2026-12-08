@@ -1,0 +1,11 @@
+test_log_and_cutoff (test_learners.TestLearners.test_log_and_cutoff) ... ok
+test_mc_every_visit (test_learners.TestLearners.test_mc_every_visit) ... ok
+test_model_missing (test_learners.TestLearners.test_model_missing) ... ok
+test_q_max_includes_unvisited (test_learners.TestLearners.test_q_max_includes_unvisited) ... ok
+test_terminal (test_learners.TestLearners.test_terminal) ... ok
+test_tie_random (test_learners.TestLearners.test_tie_random) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK

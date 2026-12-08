@@ -1,0 +1,71 @@
+MC game 1 step 1: A return=1.0
+MC game 1 step 2: B return=1.0
+MC game 2 step 1: A return=-1.0
+MC game 3 step 1: C return=0.0
+MC game 3 step 2: D return=0.0
+MC game 3 step 3: E return=0.0
+MC game 4 step 1: A return=-1.0
+MC game 4 step 2: B return=-1.0
+Model A,1,B: count,pair count,P,R=(2, 3, 0.6666666666666666, 0.0)
+Model B,0,END: count,pair count,P,R=(2, 2, 1.0, 0.0)
+Model A,1,END: count,pair count,P,R=(1, 3, 0.3333333333333333, -1.0)
+Model C,1,D: count,pair count,P,R=(1, 1, 1.0, 0.0)
+Model D,1,E: count,pair count,P,R=(1, 1, 1.0, 0.0)
+Model E,0,END: count,pair count,P,R=(1, 1, 1.0, 0.0)
+Model A,0: UNOBSERVED
+Model B,1: UNOBSERVED
+Model C,0: UNOBSERVED
+Model D,0: UNOBSERVED
+Model E,1: UNOBSERVED
+Model V1: {'A': -0.3333333333333333, 'B': 0.0, 'C': 0.0, 'D': 0.0, 'E': 0.0}
+Model V2: {'A': -0.3333333333333333, 'B': 0.0, 'C': 0.0, 'D': 0.0, 'E': 0.0}
+MC A: count=3, value=-0.3333333333333333
+MC B: count=2, value=0.0
+MC C: count=1, value=0.0
+MC D: count=1, value=0.0
+MC E: count=1, value=0.0
+TD pass 1 game 1 step 1 A: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+TD pass 1 game 1 step 2 B: reward=1, old,next,target,new=(0.0, 0.0, 1.0, 0.1)
+TD pass 1 game 2 step 1 A: reward=-1, old,next,target,new=(0.0, 0.0, -1.0, -0.1)
+TD pass 1 game 3 step 1 C: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+TD pass 1 game 3 step 2 D: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+TD pass 1 game 3 step 3 E: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+TD pass 1 game 4 step 1 A: reward=0, old,next,target,new=(-0.1, 0.1, 0.1, -0.08)
+TD pass 1 game 4 step 2 B: reward=-1, old,next,target,new=(0.1, 0.0, -1.0, -0.010000000000000009)
+TD final pass 1: {'A': -0.08, 'B': -0.010000000000000009, 'C': 0.0, 'D': 0.0, 'E': 0.0}
+TD pass 2 game 1 step 1 A: reward=0, old,next,target,new=(-0.08, -0.010000000000000009, -0.010000000000000009, -0.07300000000000001)
+TD pass 2 game 1 step 2 B: reward=1, old,next,target,new=(-0.010000000000000009, 0.0, 1.0, 0.091)
+TD pass 2 game 2 step 1 A: reward=-1, old,next,target,new=(-0.07300000000000001, 0.0, -1.0, -0.16570000000000001)
+TD pass 2 game 3 step 1 C: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+TD pass 2 game 3 step 2 D: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+TD pass 2 game 3 step 3 E: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+TD pass 2 game 4 step 1 A: reward=0, old,next,target,new=(-0.16570000000000001, 0.091, 0.091, -0.14003000000000002)
+TD pass 2 game 4 step 2 B: reward=-1, old,next,target,new=(0.091, 0.0, -1.0, -0.018100000000000005)
+TD final pass 2: {'A': -0.14003000000000002, 'B': -0.018100000000000005, 'C': 0.0, 'D': 0.0, 'E': 0.0}
+Q pass 1 game 1 step 1 A,1: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+Q pass 1 game 1 step 2 B,0: reward=1, old,next,target,new=(0.0, 0.0, 1.0, 0.1)
+Q pass 1 game 2 step 1 A,1: reward=-1, old,next,target,new=(0.0, 0.0, -1.0, -0.1)
+Q pass 1 game 3 step 1 C,1: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+Q pass 1 game 3 step 2 D,1: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+Q pass 1 game 3 step 3 E,0: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+Q pass 1 game 4 step 1 A,1: reward=0, old,next,target,new=(-0.1, 0.1, 0.1, -0.08)
+Q pass 1 game 4 step 2 B,0: reward=-1, old,next,target,new=(0.1, 0.0, -1.0, -0.010000000000000009)
+Q final pass 1 A: stick=0.0, hit=-0.08, greedy=stick
+Q final pass 1 B: stick=-0.010000000000000009, hit=0.0, greedy=hit
+Q final pass 1 C: stick=0.0, hit=0.0, greedy=tie
+Q final pass 1 D: stick=0.0, hit=0.0, greedy=tie
+Q final pass 1 E: stick=0.0, hit=0.0, greedy=tie
+Q pass 2 game 1 step 1 A,1: reward=0, old,next,target,new=(-0.08, 0.0, 0.0, -0.07200000000000001)
+Q pass 2 game 1 step 2 B,0: reward=1, old,next,target,new=(-0.010000000000000009, 0.0, 1.0, 0.091)
+Q pass 2 game 2 step 1 A,1: reward=-1, old,next,target,new=(-0.07200000000000001, 0.0, -1.0, -0.1648)
+Q pass 2 game 3 step 1 C,1: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+Q pass 2 game 3 step 2 D,1: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+Q pass 2 game 3 step 3 E,0: reward=0, old,next,target,new=(0.0, 0.0, 0.0, 0.0)
+Q pass 2 game 4 step 1 A,1: reward=0, old,next,target,new=(-0.1648, 0.091, 0.091, -0.13922)
+Q pass 2 game 4 step 2 B,0: reward=-1, old,next,target,new=(0.091, 0.0, -1.0, -0.018100000000000005)
+Q final pass 2 A: stick=0.0, hit=-0.13922, greedy=stick
+Q final pass 2 B: stick=-0.018100000000000005, hit=0.0, greedy=hit
+Q final pass 2 C: stick=0.0, hit=0.0, greedy=tie
+Q final pass 2 D: stick=0.0, hit=0.0, greedy=tie
+Q final pass 2 E: stick=0.0, hit=0.0, greedy=tie
+Comparisons: 210; mismatches (tolerance 1e-12): 0

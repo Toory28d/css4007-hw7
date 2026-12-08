@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 33,
+    "games": 100,
+    "complete": 100,
+    "cutoffs": 0,
+    "observed_states": 118,
+    "affected_states": 0,
+    "sweeps": 5,
+    "converged": true
+  },
+  {
+    "seed": 33,
+    "games": 1000,
+    "complete": 1000,
+    "cutoffs": 0,
+    "observed_states": 247,
+    "affected_states": 0,
+    "sweeps": 11,
+    "converged": true
+  },
+  {
+    "seed": 33,
+    "games": 10000,
+    "complete": 10000,
+    "cutoffs": 0,
+    "observed_states": 280,
+    "affected_states": 0,
+    "sweeps": 11,
+    "converged": true
+  }
+]
